@@ -1,0 +1,180 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\\u0438\\source\\repos\\Laba1.2_Yarmingin_D.I\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3D05995E-930A-43C3-9957-18A4FE4E82AC}|Laba1.2_Yarmingin_D.I\\Laba1.2_Yarmingin_D.I.csproj|c:\\users\\\u0438\\source\\repos\\laba1.2_yarmingin_d.i\\laba1.2_yarmingin_d.i\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3D05995E-930A-43C3-9957-18A4FE4E82AC}|Laba1.2_Yarmingin_D.I\\Laba1.2_Yarmingin_D.I.csproj|solutionrelative:laba1.2_yarmingin_d.i\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D05995E-930A-43C3-9957-18A4FE4E82AC}|Laba1.2_Yarmingin_D.I\\Laba1.2_Yarmingin_D.I.csproj|c:\\users\\\u0438\\source\\repos\\laba1.2_yarmingin_d.i\\laba1.2_yarmingin_d.i\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{3D05995E-930A-43C3-9957-18A4FE4E82AC}|Laba1.2_Yarmingin_D.I\\Laba1.2_Yarmingin_D.I.csproj|solutionrelative:laba1.2_yarmingin_d.i\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D05995E-930A-43C3-9957-18A4FE4E82AC}|Laba1.2_Yarmingin_D.I\\Laba1.2_Yarmingin_D.I.csproj|c:\\users\\\u0438\\source\\repos\\laba1.2_yarmingin_d.i\\laba1.2_yarmingin_d.i\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3D05995E-930A-43C3-9957-18A4FE4E82AC}|Laba1.2_Yarmingin_D.I\\Laba1.2_Yarmingin_D.I.csproj|solutionrelative:laba1.2_yarmingin_d.i\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D05995E-930A-43C3-9957-18A4FE4E82AC}|Laba1.2_Yarmingin_D.I\\Laba1.2_Yarmingin_D.I.csproj|c:\\users\\\u0438\\source\\repos\\laba1.2_yarmingin_d.i\\laba1.2_yarmingin_d.i\\bicycle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3D05995E-930A-43C3-9957-18A4FE4E82AC}|Laba1.2_Yarmingin_D.I\\Laba1.2_Yarmingin_D.I.csproj|solutionrelative:laba1.2_yarmingin_d.i\\bicycle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D05995E-930A-43C3-9957-18A4FE4E82AC}|Laba1.2_Yarmingin_D.I\\Laba1.2_Yarmingin_D.I.csproj|c:\\users\\\u0438\\source\\repos\\laba1.2_yarmingin_d.i\\laba1.2_yarmingin_d.i\\car.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3D05995E-930A-43C3-9957-18A4FE4E82AC}|Laba1.2_Yarmingin_D.I\\Laba1.2_Yarmingin_D.I.csproj|solutionrelative:laba1.2_yarmingin_d.i\\car.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D05995E-930A-43C3-9957-18A4FE4E82AC}|Laba1.2_Yarmingin_D.I\\Laba1.2_Yarmingin_D.I.csproj|c:\\users\\\u0438\\source\\repos\\laba1.2_yarmingin_d.i\\laba1.2_yarmingin_d.i\\truck.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3D05995E-930A-43C3-9957-18A4FE4E82AC}|Laba1.2_Yarmingin_D.I\\Laba1.2_Yarmingin_D.I.csproj|solutionrelative:laba1.2_yarmingin_d.i\\truck.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D05995E-930A-43C3-9957-18A4FE4E82AC}|Laba1.2_Yarmingin_D.I\\Laba1.2_Yarmingin_D.I.csproj|c:\\users\\\u0438\\source\\repos\\laba1.2_yarmingin_d.i\\laba1.2_yarmingin_d.i\\vehicle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3D05995E-930A-43C3-9957-18A4FE4E82AC}|Laba1.2_Yarmingin_D.I\\Laba1.2_Yarmingin_D.I.csproj|solutionrelative:laba1.2_yarmingin_d.i\\vehicle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D05995E-930A-43C3-9957-18A4FE4E82AC}|Laba1.2_Yarmingin_D.I\\Laba1.2_Yarmingin_D.I.csproj|c:\\users\\\u0438\\source\\repos\\laba1.2_yarmingin_d.i\\laba1.2_yarmingin_d.i\\style\\light.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{3D05995E-930A-43C3-9957-18A4FE4E82AC}|Laba1.2_Yarmingin_D.I\\Laba1.2_Yarmingin_D.I.csproj|solutionrelative:laba1.2_yarmingin_d.i\\style\\light.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D05995E-930A-43C3-9957-18A4FE4E82AC}|Laba1.2_Yarmingin_D.I\\Laba1.2_Yarmingin_D.I.csproj|c:\\users\\\u0438\\source\\repos\\laba1.2_yarmingin_d.i\\laba1.2_yarmingin_d.i\\style\\dark.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{3D05995E-930A-43C3-9957-18A4FE4E82AC}|Laba1.2_Yarmingin_D.I\\Laba1.2_Yarmingin_D.I.csproj|solutionrelative:laba1.2_yarmingin_d.i\\style\\dark.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\\u0438\\source\\repos\\Laba1.2_Yarmingin_D.I\\Laba1.2_Yarmingin_D.I\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "Laba1.2_Yarmingin_D.I\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\\u0438\\source\\repos\\Laba1.2_Yarmingin_D.I\\Laba1.2_Yarmingin_D.I\\MainWindow.xaml",
+              "RelativeToolTip": "Laba1.2_Yarmingin_D.I\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-24T04:21:35.976Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\\u0438\\source\\repos\\Laba1.2_Yarmingin_D.I\\Laba1.2_Yarmingin_D.I\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "Laba1.2_Yarmingin_D.I\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\\u0438\\source\\repos\\Laba1.2_Yarmingin_D.I\\Laba1.2_Yarmingin_D.I\\MainWindow.xaml.cs",
+              "RelativeToolTip": "Laba1.2_Yarmingin_D.I\\MainWindow.xaml.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAAAmwEcAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T04:21:33.478Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "App.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\\u0438\\source\\repos\\Laba1.2_Yarmingin_D.I\\Laba1.2_Yarmingin_D.I\\App.xaml.cs",
+              "RelativeDocumentMoniker": "Laba1.2_Yarmingin_D.I\\App.xaml.cs",
+              "ToolTip": "C:\\Users\\\u0438\\source\\repos\\Laba1.2_Yarmingin_D.I\\Laba1.2_Yarmingin_D.I\\App.xaml.cs",
+              "RelativeToolTip": "Laba1.2_Yarmingin_D.I\\App.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T06:14:24.154Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Vehicle.cs",
+              "DocumentMoniker": "C:\\Users\\\u0438\\source\\repos\\Laba1.2_Yarmingin_D.I\\Laba1.2_Yarmingin_D.I\\Vehicle.cs",
+              "RelativeDocumentMoniker": "Laba1.2_Yarmingin_D.I\\Vehicle.cs",
+              "ToolTip": "C:\\Users\\\u0438\\source\\repos\\Laba1.2_Yarmingin_D.I\\Laba1.2_Yarmingin_D.I\\Vehicle.cs",
+              "RelativeToolTip": "Laba1.2_Yarmingin_D.I\\Vehicle.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T06:02:46.184Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Truck.cs",
+              "DocumentMoniker": "C:\\Users\\\u0438\\source\\repos\\Laba1.2_Yarmingin_D.I\\Laba1.2_Yarmingin_D.I\\Truck.cs",
+              "RelativeDocumentMoniker": "Laba1.2_Yarmingin_D.I\\Truck.cs",
+              "ToolTip": "C:\\Users\\\u0438\\source\\repos\\Laba1.2_Yarmingin_D.I\\Laba1.2_Yarmingin_D.I\\Truck.cs",
+              "RelativeToolTip": "Laba1.2_Yarmingin_D.I\\Truck.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T06:04:16.074Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Car.cs",
+              "DocumentMoniker": "C:\\Users\\\u0438\\source\\repos\\Laba1.2_Yarmingin_D.I\\Laba1.2_Yarmingin_D.I\\Car.cs",
+              "RelativeDocumentMoniker": "Laba1.2_Yarmingin_D.I\\Car.cs",
+              "ToolTip": "C:\\Users\\\u0438\\source\\repos\\Laba1.2_Yarmingin_D.I\\Laba1.2_Yarmingin_D.I\\Car.cs",
+              "RelativeToolTip": "Laba1.2_Yarmingin_D.I\\Car.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAABXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T06:03:47.409Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Bicycle.cs",
+              "DocumentMoniker": "C:\\Users\\\u0438\\source\\repos\\Laba1.2_Yarmingin_D.I\\Laba1.2_Yarmingin_D.I\\Bicycle.cs",
+              "RelativeDocumentMoniker": "Laba1.2_Yarmingin_D.I\\Bicycle.cs",
+              "ToolTip": "C:\\Users\\\u0438\\source\\repos\\Laba1.2_Yarmingin_D.I\\Laba1.2_Yarmingin_D.I\\Bicycle.cs",
+              "RelativeToolTip": "Laba1.2_Yarmingin_D.I\\Bicycle.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAABZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T06:03:13.071Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Dark.xaml",
+              "DocumentMoniker": "C:\\Users\\\u0438\\source\\repos\\Laba1.2_Yarmingin_D.I\\Laba1.2_Yarmingin_D.I\\Style\\Dark.xaml",
+              "RelativeDocumentMoniker": "Laba1.2_Yarmingin_D.I\\Style\\Dark.xaml",
+              "ToolTip": "C:\\Users\\\u0438\\source\\repos\\Laba1.2_Yarmingin_D.I\\Laba1.2_Yarmingin_D.I\\Style\\Dark.xaml",
+              "RelativeToolTip": "Laba1.2_Yarmingin_D.I\\Style\\Dark.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-24T05:46:01.403Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Light.xaml",
+              "DocumentMoniker": "C:\\Users\\\u0438\\source\\repos\\Laba1.2_Yarmingin_D.I\\Laba1.2_Yarmingin_D.I\\Style\\Light.xaml",
+              "RelativeDocumentMoniker": "Laba1.2_Yarmingin_D.I\\Style\\Light.xaml",
+              "ToolTip": "C:\\Users\\\u0438\\source\\repos\\Laba1.2_Yarmingin_D.I\\Laba1.2_Yarmingin_D.I\\Style\\Light.xaml",
+              "RelativeToolTip": "Laba1.2_Yarmingin_D.I\\Style\\Light.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-24T05:45:46.459Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
